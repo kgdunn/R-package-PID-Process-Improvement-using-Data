@@ -47,7 +47,7 @@
 	Certain blocks are not unique. For example, a \eqn{2^{8-3}} resolution IV design (with 32 runs and 8 factors) is shown as having +/-\bold{F = ABC}, +/-\bold{G=ABD} and +/-\bold{H=ACDE}. But another option is  +/-\bold{H=BCDE}, which you might see in other software, or tables in textbooks.
 }
 
-\author{Kevin Dunn, <kgdunn@gmail.com>}
+\author{Kevin Dunn, <Kevin.Dunn@learnche.org>}
 
 
 \seealso{

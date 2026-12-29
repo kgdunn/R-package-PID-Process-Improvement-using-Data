@@ -46,7 +46,7 @@ when production rates are too high.
 }
 
 
-\author{Kevin Dunn, <kgdunn@gmail.com>}
+\author{Kevin Dunn, <Kevin.Dunn@learnche.org>}
 
 
 

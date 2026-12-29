@@ -45,7 +45,7 @@ Can you determine the best combination of conditions, using a systematic method 
 }
 
 
-\author{Kevin Dunn, <kgdunn@gmail.com>}
+\author{Kevin Dunn, <Kevin.Dunn@learnche.org>}
 
 
 

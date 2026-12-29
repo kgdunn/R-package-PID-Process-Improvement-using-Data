@@ -69,7 +69,7 @@ Kevin Dunn, 2010 to 2027, \emph{Process Improvement using Data}, \url{https://le
 
 
 
-\author{Kevin Dunn, <kgdunn@gmail.com>}
+\author{Kevin Dunn, <Kevin.Dunn@learnche.org>}
 
 
 
