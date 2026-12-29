@@ -1,4 +1,4 @@
-# (c) Kevin Dunn, 2018-2026.
+# (c) Kevin Dunn, 2018-2027.
 
 #' @export
 manufacture <- function(P=0.75, T=325){

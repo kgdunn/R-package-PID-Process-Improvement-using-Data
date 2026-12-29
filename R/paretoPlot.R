@@ -1,4 +1,4 @@
-# (c) Kevin Dunn, 2014-2026.
+# (c) Kevin Dunn, 2014-2027.
 
 #' @export
 paretoPlot <- function(lsmodel, xlab="Effect name", ylab="Magnitude of effect",

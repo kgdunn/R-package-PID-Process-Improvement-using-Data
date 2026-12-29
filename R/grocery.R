@@ -1,4 +1,4 @@
-# (c) Kevin Dunn, 2018-2026.
+# (c) Kevin Dunn, 2018-2027.
 
 #' @export
 grocery <- function(P=3.46, H=150){
