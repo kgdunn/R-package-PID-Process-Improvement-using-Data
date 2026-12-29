@@ -26,7 +26,7 @@ Other packages that you can use immediately for experimental design are: \pkg{\l
 \author{
 Kevin Dunn
 
-Maintainer: Kevin Dunn <kgdunn@gmail.com>
+Maintainer: Kevin Dunn <Kevin.Dunn@learnche.org>
 }
 \references{
     Box G. E. P, Hunter, W. C. and Hunter, J. S. (2005)

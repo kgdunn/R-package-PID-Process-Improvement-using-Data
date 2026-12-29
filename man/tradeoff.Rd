@@ -51,7 +51,7 @@ Arthur Fries and William G. Hunter, (1980) Minimum Aberration \eqn{2^{k-p}} Desi
 
 
 
-\author{Kevin Dunn, <kgdunn@gmail.com>}
+\author{Kevin Dunn, <Kevin.Dunn@learnche.org>}
 
 \seealso{\code{\link{tradeOffTable}} for a visual representation of this information.}
 \examples{

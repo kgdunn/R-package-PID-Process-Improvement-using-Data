@@ -3,9 +3,9 @@ Title: Process Improvement using Data
 Version: 0.65
 Date: 2026-01-10
 Authors@R: c(person("Kevin", "Dunn", role = c("aut", "cre"),
-  	     email = "kgdunn@gmail.com"))
+  	     email = "Kevin.Dunn@learnche.org"))
 Author: Kevin Dunn [aut, cre]
-Maintainer: Kevin Dunn <kgdunn@gmail.com>
+Maintainer: Kevin Dunn <Kevin.Dunn@learnche.org>
 Imports: ggplot2, stats, png, FrF2, DoE.base, FrF2.catlg128
 Suggests: MASS
 Description: A collection of scripts and data files for the statistics text:

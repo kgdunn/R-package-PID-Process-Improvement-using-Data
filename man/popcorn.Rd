@@ -38,7 +38,7 @@ experimentation to determine the optimum time, with the fewest number of functio
 }
 
 
-\author{Kevin Dunn, <kgdunn@gmail.com>}
+\author{Kevin Dunn, <Kevin.Dunn@learnche.org>}
 
 
 
