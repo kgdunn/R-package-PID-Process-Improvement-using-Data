@@ -1,4 +1,4 @@
-# (c) Kevin Dunn, 2018-2026.
+# (c) Kevin Dunn, 2018-2027.
 
 #' @export
 popcorn <- function(T=120){
